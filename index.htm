@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ali Hassan | Laboratory Technologist & Blood Bank Manager</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+        /* ===== CONTACT SECTION (modern styling) ===== */
+        #contact {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #eef5ff 0%, #ffffff 100%);
+        }
+        #contact .section-title h2 {
+            color: #1e1e2a;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        #contact .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+        #contact .contact-card {
+            background: #ffffff;
+            padding: 2.5rem 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            min-width: 260px;
+            box-shadow: 0 10px 30px rgba(0, 86, 179, 0.08);
+            transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            border: 1px solid rgba(0, 86, 179, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+        #contact .contact-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #0056b3, #4a9eff);
+            transition: height 0.3s ease;
+        }
+        #contact .contact-card:hover::before {
+            height: 6px;
+        }
+        #contact .contact-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 16px 40px rgba(0, 86, 179, 0.15);
+            border-color: rgba(0, 86, 179, 0.15);
+        }
+        #contact .contact-card i {
+            font-size: 2.8rem;
+            color: #0056b3;
+            margin-bottom: 1rem;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+        #contact .contact-card:hover i {
+            transform: scale(1.1) rotate(5deg);
+        }
+        #contact .contact-card h4 {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #1e1e2a;
+            font-size: 1.3rem;
+        }
+        #contact .contact-card a {
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: color 0.3s;
+        }
+        #contact .contact-card a:hover {
+            color: #003d80;
+            text-decoration: underline;
+        }
+        #contact .contact-card .phone-link {
+            font-size: 1.3rem;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+            color: #1e1e2a;
+        }
+        #contact .contact-card .phone-link:hover {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        #contact .btn-form {
+            display: inline-block;
+            background: linear-gradient(135deg, #0056b3, #007bff);
+            color: #fff;
+            padding: 0.9rem 2.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-top: 0.8rem;
+            box-shadow: 0 4px 15px rgba(0, 86, 179, 0.3);
+            border: none;
+        }
+        #contact .btn-form:hover {
+            background: linear-gradient(135deg, #003d80, #0056b3);
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 8px 25px rgba(0, 86, 179, 0.4);
+        }
+        #contact .btn-form i {
+            margin-right: 10px;
+            font-size: 1.1rem;
+            color: #fff;
+            transform: none !important;
+        }
+        @media (max-width: 600px) {
+            #contact .contact-card {
+                min-width: 180px;
+                padding: 2rem 1.5rem;
+                width: 100%;
+                max-width: 340px;
+            }
+            #contact .contact-card .phone-link {
+                font-size: 1.1rem;
+            }
+            #contact .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+
+        /* ===== keep other styles untouched ===== */
+        /* (All other existing styles remain as they were) */
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h2>Ali Hassan</h2>
+            </div>
+            <nav>
+                <ul id="menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h4>Hello, I'm</h4>
+                <h1>Ali Hassan</h1>
+                <h2>Lab Technologist</h2>
+                <h3>Blood Bank Operations Manager</h3>
+                <p>
+                    Dedicated healthcare professional with experience managing multiple Blood Banks and Clinical Laboratories while maintaining quality standards, regulatory compliance, patient safety, and laboratory excellence.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Hire Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="pic.jpeg" alt="profile" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div>
+                    <img src="pic2.jpeg" alt="About" />
+                </div>
+                <div>
+                    <h3>Professional Profile</h3>
+                    <p>
+                        I am a dedicated Laboratory Technologist passionate about improving healthcare through quality laboratory diagnostics and efficient Blood Bank management.
+                    </p>
+                    <p>
+                        I have successfully managed three Blood Banks and one Medical Laboratory, ensuring high-quality diagnostic services, staff supervision, quality assurance, biosafety, and regulatory compliance.
+                    </p>
+                    <div class="about-info">
+                        <div>
+                            <h4>Experience</h4>
+                            <p>6+ Years</p>
+                        </div>
+                        <div>
+                            <h4>Blood Banks Managed</h4>
+                            <p>3</p>
+                        </div>
+                        <div>
+                            <h4>Projects</h4>
+                            <p>20+</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="gray">
+        <div class="container">
+            <div class="section-title">
+                <h2>Blood banks details</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Blood bank No 1</h3>
+                    <h4>Alnoor Hospital Faisalabad</h4>
+                    <p>
+                        Managed blood collection, blood component preparation, donor screening, inventory management, quality control, crossmatching, and staff supervision.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Blood bank No 2</h3>
+                    <h4>RIMS Hospital Jhang</h4>
+                    <p>
+                        Improved inventory management systems and reduced blood product wastage through better planning and quality monitoring.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Blood bank No 3</h3>
+                    <h4>Haleema Surgical Hospital Shorkot</h4>
+                    <p>
+                        Managed donor recruitment programs, equipment maintenance, biosafety implementation, and compliance with healthcare regulations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>Professional Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-vial"></i>
+                    <h3>Blood Banking</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Quality Assurance</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Team Leadership</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Healthcare Management</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat">
+                <h2>3</h2>
+                <p>Blood Banks</p>
+            </div>
+            <div class="stat">
+                <h2>6+</h2>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat">
+                <h2>100%</h2>
+                <p>Quality Commitment</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Projects</h2>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <h3>Blood Inventory Optimization</h3>
+                    <p>
+                        Developed inventory monitoring systems to minimize blood wastage and improve availability.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Quality Improvement</h3>
+                    <p>
+                        Introduced laboratory quality control procedures and documentation systems.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Staff Training</h3>
+                    <p>
+                        Conducted continuous education sessions on biosafety, quality management, and laboratory standards.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CERTIFICATES ================= -->
+    <section id="certificates" class="gray">
+        <div class="container">
+            <div class="section-title">
+                <h2>Certificates</h2>
+            </div>
+            <ul class="certificate-list">
+                <li>Medical Laboratory Technology</li>
+                <li>Blood Transfusion Services</li>
+                <li>Good Clinical Laboratory Practice</li>
+                <li>Quality Management Systems</li>
+                <li>Biosafety Training</li>
+                <li>Infection Prevention & Control</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Gallery</h2>
+            </div>
+            <div class="gallery">
+                <img src="1.jpeg" alt="Gallery 1" />
+                <img src="2.jpeg" alt="Gallery 2" />
+                <img src="3.jpeg" alt="Gallery 3" />
+                <img src="4.jpeg" alt="Gallery 4" />
+                <img src="sd.jpeg" alt="Gallery 5" />
+                <img src="mm.jpeg" alt="Gallery 6" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section id="testimonials" class="gray">
+        <div class="container">
+            <div class="section-title">
+                <h2>Testimonials</h2>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <p>
+                        "Excellent laboratory leader with exceptional blood bank management skills."
+                    </p>
+                    <h4>- Hospital Director</h4>
+                </div>
+                <div class="card">
+                    <p>
+                        "Highly organized and committed to patient safety and quality healthcare."
+                    </p>
+                    <h4>- Senior Pathologist</h4>
+                </div>
+                <div class="card">
+                    <p>
+                        "Highly organized and committed to patient safety and quality healthcare."
+                    </p>
+                    <h4>Isaar ul qasmi</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT (no form) ================= -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Me</h2>
+            </div>
+
+            <div class="contact-info">
+
+                <!-- Phone -->
+                <div class="contact-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h4>Call / WhatsApp</h4>
+                    <a href="tel:+923231000123" class="phone-link">
+                        0323 1000123
+                    </a>
+                </div>
+
+                <!-- Google Form Link -->
+                <div class="contact-card">
+                    <i class="fas fa-paper-plane"></i>
+                    <h4>Send a Message</h4>
+                    <a href="https://forms.gle/btaxLmbXFaRUx2ha9" target="_blank" class="btn-form">
+                        <i class="fas fa-external-link-alt"></i> Contact Form
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="container">
+            <h2>Ali Hassan</h2>
+            <p>
+                Medical Laboratory Technician | Blood Bank Operations Manager
+            </p>
+            <div class="social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>
+                &copy; 2026 All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
