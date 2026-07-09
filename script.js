@@ -10,15 +10,21 @@
 const menuBtn = document.querySelector(".menu-btn");
 const nav = document.querySelector("nav");
 
-menuBtn.addEventListener("click", () => {
-    nav.classList.toggle("active");
-});
+if (menuBtn && nav) {
+    menuBtn.addEventListener("click", () => {
+        nav.classList.toggle("active");
+    });
+} else {
+    console.warn("Navigation elements (.menu-btn / nav) not found; mobile menu toggle disabled.");
+}
 
 // Close menu after clicking a link
 
 document.querySelectorAll("nav a").forEach(link => {
     link.addEventListener("click", () => {
-        nav.classList.remove("active");
+        if (nav) {
+            nav.classList.remove("active");
+        }
     });
 });
 
@@ -29,15 +35,21 @@ document.querySelectorAll("nav a").forEach(link => {
 
 const header = document.querySelector("header");
 
-window.addEventListener("scroll", () => {
+if (header) {
 
-    if (window.scrollY > 80) {
-        header.classList.add("sticky");
-    } else {
-        header.classList.remove("sticky");
-    }
+    window.addEventListener("scroll", () => {
 
-});
+        if (window.scrollY > 80) {
+            header.classList.add("sticky");
+        } else {
+            header.classList.remove("sticky");
+        }
+
+    });
+
+} else {
+    console.warn("Header element not found; sticky header disabled.");
+}
 
 
 // ================================
@@ -162,7 +174,11 @@ function startCounter() {
 
     if (started) return;
 
-    if (window.scrollY > document.querySelector(".stats").offsetTop - 500) {
+    const stats = document.querySelector(".stats");
+
+    if (!stats) return;
+
+    if (window.scrollY > stats.offsetTop - 500) {
 
         counters.forEach(counter => {
 
