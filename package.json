@@ -1,0 +1,23 @@
+{
+  "name": "ali-hassan-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Medical Portfolio (static site) — unit tests for script.js",
+  "private": true,
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "setupFiles": [
+      "<rootDir>/tests/setup.js"
+    ],
+    "collectCoverageFrom": [
+      "script.js"
+    ]
+  }
+}
