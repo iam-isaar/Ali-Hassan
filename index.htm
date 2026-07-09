@@ -3,13 +3,18 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Security headers (meta-supported directives) -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; script-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.gle" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
     <title>Ali Hassan | Laboratory Technologist & Blood Bank Manager</title>
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous" />
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <!-- Font Awesome (Subresource Integrity pinned) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css" />
@@ -420,7 +425,7 @@
                 <div class="contact-card">
                     <i class="fas fa-paper-plane"></i>
                     <h4>Send a Message</h4>
-                    <a href="https://forms.gle/btaxLmbXFaRUx2ha9" target="_blank" class="btn-form">
+                    <a href="https://forms.gle/btaxLmbXFaRUx2ha9" target="_blank" rel="noopener noreferrer" class="btn-form">
                         <i class="fas fa-external-link-alt"></i> Contact Form
                     </a>
                 </div>
